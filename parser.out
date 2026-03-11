@@ -1,0 +1,186 @@
+Created by PLY version 3.11 (http://www.dabeaz.com/ply)
+
+Grammar
+
+Rule 0     S' -> expression
+Rule 1     expression -> expression product_or_comment
+Rule 2     expression -> product_or_comment
+Rule 3     product_or_comment -> product
+Rule 4     product_or_comment -> comment
+Rule 5     comment -> LPAREN comments RPAREN
+Rule 6     comments -> comments SEMICOLON COMMENT
+Rule 7     comments -> COMMENT
+Rule 8     product -> product SLASH TOKEN
+Rule 9     product -> TOKEN
+
+Terminals, with rules where they appear
+
+COMMENT              : 6 7
+LPAREN               : 5
+RPAREN               : 5
+SEMICOLON            : 6
+SLASH                : 8
+TOKEN                : 8 9
+error                : 
+
+Nonterminals, with rules where they appear
+
+comment              : 4
+comments             : 5 6
+expression           : 1 0
+product              : 3 8
+product_or_comment   : 1 2
+
+Parsing method: LALR
+
+state 0
+
+    (0) S' -> . expression
+    (1) expression -> . expression product_or_comment
+    (2) expression -> . product_or_comment
+    (3) product_or_comment -> . product
+    (4) product_or_comment -> . comment
+    (8) product -> . product SLASH TOKEN
+    (9) product -> . TOKEN
+    (5) comment -> . LPAREN comments RPAREN
+
+    TOKEN           shift and go to state 5
+    LPAREN          shift and go to state 6
+
+    expression                     shift and go to state 1
+    product_or_comment             shift and go to state 2
+    product                        shift and go to state 3
+    comment                        shift and go to state 4
+
+state 1
+
+    (0) S' -> expression .
+    (1) expression -> expression . product_or_comment
+    (3) product_or_comment -> . product
+    (4) product_or_comment -> . comment
+    (8) product -> . product SLASH TOKEN
+    (9) product -> . TOKEN
+    (5) comment -> . LPAREN comments RPAREN
+
+    TOKEN           shift and go to state 5
+    LPAREN          shift and go to state 6
+
+    product_or_comment             shift and go to state 7
+    product                        shift and go to state 3
+    comment                        shift and go to state 4
+
+state 2
+
+    (2) expression -> product_or_comment .
+
+    TOKEN           reduce using rule 2 (expression -> product_or_comment .)
+    LPAREN          reduce using rule 2 (expression -> product_or_comment .)
+    $end            reduce using rule 2 (expression -> product_or_comment .)
+
+
+state 3
+
+    (3) product_or_comment -> product .
+    (8) product -> product . SLASH TOKEN
+
+    TOKEN           reduce using rule 3 (product_or_comment -> product .)
+    LPAREN          reduce using rule 3 (product_or_comment -> product .)
+    $end            reduce using rule 3 (product_or_comment -> product .)
+    SLASH           shift and go to state 8
+
+
+state 4
+
+    (4) product_or_comment -> comment .
+
+    TOKEN           reduce using rule 4 (product_or_comment -> comment .)
+    LPAREN          reduce using rule 4 (product_or_comment -> comment .)
+    $end            reduce using rule 4 (product_or_comment -> comment .)
+
+
+state 5
+
+    (9) product -> TOKEN .
+
+    SLASH           reduce using rule 9 (product -> TOKEN .)
+    TOKEN           reduce using rule 9 (product -> TOKEN .)
+    LPAREN          reduce using rule 9 (product -> TOKEN .)
+    $end            reduce using rule 9 (product -> TOKEN .)
+
+
+state 6
+
+    (5) comment -> LPAREN . comments RPAREN
+    (6) comments -> . comments SEMICOLON COMMENT
+    (7) comments -> . COMMENT
+
+    COMMENT         shift and go to state 10
+
+    comments                       shift and go to state 9
+
+state 7
+
+    (1) expression -> expression product_or_comment .
+
+    TOKEN           reduce using rule 1 (expression -> expression product_or_comment .)
+    LPAREN          reduce using rule 1 (expression -> expression product_or_comment .)
+    $end            reduce using rule 1 (expression -> expression product_or_comment .)
+
+
+state 8
+
+    (8) product -> product SLASH . TOKEN
+
+    TOKEN           shift and go to state 11
+
+
+state 9
+
+    (5) comment -> LPAREN comments . RPAREN
+    (6) comments -> comments . SEMICOLON COMMENT
+
+    RPAREN          shift and go to state 12
+    SEMICOLON       shift and go to state 13
+
+
+state 10
+
+    (7) comments -> COMMENT .
+
+    RPAREN          reduce using rule 7 (comments -> COMMENT .)
+    SEMICOLON       reduce using rule 7 (comments -> COMMENT .)
+
+
+state 11
+
+    (8) product -> product SLASH TOKEN .
+
+    SLASH           reduce using rule 8 (product -> product SLASH TOKEN .)
+    TOKEN           reduce using rule 8 (product -> product SLASH TOKEN .)
+    LPAREN          reduce using rule 8 (product -> product SLASH TOKEN .)
+    $end            reduce using rule 8 (product -> product SLASH TOKEN .)
+
+
+state 12
+
+    (5) comment -> LPAREN comments RPAREN .
+
+    TOKEN           reduce using rule 5 (comment -> LPAREN comments RPAREN .)
+    LPAREN          reduce using rule 5 (comment -> LPAREN comments RPAREN .)
+    $end            reduce using rule 5 (comment -> LPAREN comments RPAREN .)
+
+
+state 13
+
+    (6) comments -> comments SEMICOLON . COMMENT
+
+    COMMENT         shift and go to state 14
+
+
+state 14
+
+    (6) comments -> comments SEMICOLON COMMENT .
+
+    RPAREN          reduce using rule 6 (comments -> comments SEMICOLON COMMENT .)
+    SEMICOLON       reduce using rule 6 (comments -> comments SEMICOLON COMMENT .)
+

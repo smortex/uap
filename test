@@ -1,0 +1,107 @@
+Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.6099.71 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+
+apache.ua.device.brand
+	Spider
+apache.ua.device.family
+	Spider
+apache.ua.device.model
+	Smartphone
+apache.ua.os.family
+	Android
+apache.ua.os.major
+	6
+apache.ua.os.minor
+	0
+apache.ua.os.patch
+	1
+apache.ua.user_agent.family
+	Googlebot
+apache.ua.user_agent.major
+	2
+apache.ua.user_agent.minor
+	1
+
+gitlab-runner 16.6.1 (16-6-stable; go1.20.10; linux/amd64)
+
+apache.ua.device.family
+	Other
+apache.ua.os.family
+	Linux
+apache.ua.user_agent.family
+	Other
+
+
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0
+
+	
+apache.ua.device.family
+	Other
+apache.ua.os.family
+	Windows
+apache.ua.os.major
+	10
+apache.ua.user_agent.family
+	Edge
+apache.ua.user_agent.major
+	120
+apache.ua.user_agent.minor
+	0
+apache.ua.user_agent.patch
+	0
+
+Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:121.0) Gecko/20100101 Firefox/121.0
+
+apache.ua.device.family
+	Other
+apache.ua.os.family
+	Windows
+apache.ua.os.major
+	10
+apache.ua.user_agent.family
+	Firefox
+apache.ua.user_agent.major
+	121
+apache.ua.user_agent.minor
+	0
+
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:77.0) Gecko/20100101 Firefox/77.0
+	
+apache.ua.device.brand
+	Apple
+apache.ua.device.family
+	Mac
+apache.ua.device.model
+	Mac
+apache.ua.os.family
+	Mac OS X
+apache.ua.os.major
+	10
+apache.ua.os.minor
+	15
+apache.ua.user_agent.family
+	Firefox
+apache.ua.user_agent.major
+	77
+apache.ua.user_agent.minor
+	
+
+Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+
+apache.ua.device.brand
+	Generic_Android
+apache.ua.device.family
+	K
+apache.ua.device.model
+	K
+apache.ua.os.family
+	Android
+apache.ua.os.major
+	10
+apache.ua.user_agent.family
+	Chrome Mobile
+apache.ua.user_agent.major
+	120
+apache.ua.user_agent.minor
+	0
+apache.ua.user_agent.patch
+	0

@@ -1,0 +1,29 @@
+[Browser]
+
+[[Chrome]]
+(KHTML, like Gecko) Chrome Safari
+
+[[Opera]]
+OPR
+Opera Presto
+
+[[Edge]]
+Edg
+
+[[Safari]]
+Mobile Safari
+
+[[Firefox]]
+Firefox
+
+[Platform]
+[[Android]]
+Mozilla (Andoid (os.version))
+
+[Bot]
+(+http*)
+
+[curl]
+curl
+
+
